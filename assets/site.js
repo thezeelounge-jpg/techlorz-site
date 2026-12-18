@@ -2,6 +2,7 @@
   // CONFIG: contact form backend. Submissions are delivered by FormSubmit to FORM_TARGET.
   // To switch delivery to info@techlorz.com later, change FORM_TARGET (after activating that address with FormSubmit).
   var FORM_TARGET = 'https://formsubmit.co/ajax/thezeelounge@gmail.com';
+  var FORM_ERROR_HTML = 'Something went wrong. Please email info@techlorz.com or message us on <a href="https://wa.me/923364521726" target="_blank" rel="noopener">WhatsApp</a>.';
 
   var menuBtn = document.querySelector('.menu-btn');
   var links = document.querySelector('.nav-links');
@@ -63,13 +64,11 @@
           form.querySelector('.modal-success').hidden = false;
         } else {
           status.className = 'form-status err';
-          status.textContent = (res.j && res.j.message && /activ/i.test(res.j.message))
-            ? 'The form is being activated. Please email info@techlorz.com for now.'
-            : 'Sorry, the message could not be sent. Please email info@techlorz.com.';
+          status.innerHTML = FORM_ERROR_HTML;
         }
       }).catch(function(){
         status.className = 'form-status err';
-        status.textContent = 'Sorry, the message could not be sent. Please email info@techlorz.com.';
+        status.innerHTML = FORM_ERROR_HTML;
       }).finally(function(){ btn.disabled = false; btn.textContent = label; });
     });
   }
