@@ -353,3 +353,13 @@ section{position:relative}
 
 /* LinkedIn footer link */
 .social-linkedin svg{color:#0A66C2}
+
+/* Services FAQ */
+.faq-list{display:grid;gap:12px;max-width:860px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 20px;box-shadow:var(--shadow-sm)}
+.faq-item summary{cursor:pointer;font-weight:700;font-size:17px;color:var(--ink);list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"";flex:none;width:10px;height:10px;border-right:2px solid var(--indigo-ink);border-bottom:2px solid var(--indigo-ink);transform:rotate(45deg);margin-top:-4px;transition:transform .2s}
+.faq-item[open] summary::after{transform:rotate(-135deg);margin-top:4px}
+.faq-item summary:focus-visible{outline:2px solid var(--indigo-ink);outline-offset:4px;border-radius:6px}
+.faq-item p{margin:10px 0 0;color:var(--ink-2);font-size:16px}

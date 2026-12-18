@@ -8,6 +8,7 @@ Techlorz works with an international audience. Contact: info@techlorz.com. Websi
 
 - [Home](https://techlorz.com/): Overview of the studio, the services it offers, showcase work, the process from idea to release, and company details.
 - [Services](https://techlorz.com/services/): Each service in detail, including what is included and what the client receives.
+- [Services FAQ](https://techlorz.com/services/#faq): Answers to common questions about what Techlorz builds, how a project starts, platforms and technologies, AI and automation services, app store publishing, support after launch, contact options, and account deletion.
 - [Our Story](https://techlorz.com/story/): The studio's mission, what it does, its approach, and how it works after launch.
 - [Privacy Policy](https://techlorz.com/privacy/): How personal information is handled on the website and in mobile apps published by the company.
 - [Account and data deletion](https://techlorz.com/privacy/#account-deletion): How to request deletion of an account and its data for apps published by TECHLORZ (SMC-PRIVATE) LIMITED.
