@@ -1,0 +1,76 @@
+(function(){
+  // CONFIG: contact form backend. Submissions are delivered by FormSubmit to FORM_TARGET.
+  // To switch delivery to info@techlorz.com later, change FORM_TARGET (after activating that address with FormSubmit).
+  var FORM_TARGET = 'https://formsubmit.co/ajax/thezeelounge@gmail.com';
+
+  var menuBtn = document.querySelector('.menu-btn');
+  var links = document.querySelector('.nav-links');
+  if (menuBtn && links) {
+    menuBtn.addEventListener('click', function(){
+      var open = links.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  }
+
+  var modal = document.getElementById('contact-modal');
+  var lastFocus = null;
+  function openModal(e){
+    if (e) e.preventDefault();
+    if (!modal) return;
+    lastFocus = document.activeElement;
+    if (links) links.classList.remove('open');
+    var svc = e && e.currentTarget && e.currentTarget.getAttribute('data-service');
+    if (svc) { var sel = modal.querySelector('[name=service]'); if (sel) sel.value = svc; }
+    if (typeof modal.showModal === 'function') modal.showModal(); else modal.setAttribute('open','');
+    var first = modal.querySelector('input[name=name]'); if (first) setTimeout(function(){ first.focus(); }, 30);
+  }
+  function closeModal(){
+    if (!modal) return;
+    if (typeof modal.close === 'function') modal.close(); else modal.removeAttribute('open');
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  document.querySelectorAll('[data-open-contact]').forEach(function(el){ el.addEventListener('click', openModal); });
+  if (modal) {
+    modal.querySelectorAll('[data-close-modal]').forEach(function(el){ el.addEventListener('click', closeModal); });
+    modal.addEventListener('click', function(e){ if (e.target === modal) closeModal(); });
+    if (location.hash === '#contact-form') openModal();
+  }
+
+  var form = document.getElementById('contact-form');
+  if (form) {
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var status = form.querySelector('.form-status');
+      var btn = form.querySelector('button[type=submit]');
+      if (!form.reportValidity()) return;
+      var data = {};
+      new FormData(form).forEach(function(v,k){ data[k] = v; });
+      if (data._honey) return; // bot trap
+      data._subject = 'New website enquiry from ' + (data.name || 'techlorz.com');
+      data._template = 'table';
+      data._captcha = 'false';
+      status.className = 'form-status';
+      btn.disabled = true; var label = btn.textContent; btn.textContent = 'Sending…';
+      fetch(FORM_TARGET, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify(data)
+      }).then(function(r){ return r.json().catch(function(){ return {}; }).then(function(j){ return { ok: r.ok, j: j }; }); })
+      .then(function(res){
+        var success = res.ok && (res.j.success === true || res.j.success === 'true');
+        if (success) {
+          form.querySelector('.form-body').hidden = true;
+          form.querySelector('.modal-success').hidden = false;
+        } else {
+          status.className = 'form-status err';
+          status.textContent = (res.j && res.j.message && /activ/i.test(res.j.message))
+            ? 'The form is being activated. Please email info@techlorz.com or call +92 333 4647950 for now.'
+            : 'Sorry, the message could not be sent. Please email info@techlorz.com or call +92 333 4647950.';
+        }
+      }).catch(function(){
+        status.className = 'form-status err';
+        status.textContent = 'Sorry, the message could not be sent. Please email info@techlorz.com or call +92 333 4647950.';
+      }).finally(function(){ btn.disabled = false; btn.textContent = label; });
+    });
+  }
+})();
