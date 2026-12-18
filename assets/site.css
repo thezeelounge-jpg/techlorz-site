@@ -350,3 +350,6 @@ section{position:relative}
 }
 @media (max-width:600px){.auto-grid{grid-template-columns:1fr}}
 @media (max-width:420px){.mega-ai-list{grid-template-columns:1fr}}
+
+/* LinkedIn footer link */
+.social-linkedin svg{color:#0A66C2}

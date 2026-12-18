@@ -64,12 +64,12 @@
         } else {
           status.className = 'form-status err';
           status.textContent = (res.j && res.j.message && /activ/i.test(res.j.message))
-            ? 'The form is being activated. Please email info@techlorz.com or call +92 333 4647950 for now.'
-            : 'Sorry, the message could not be sent. Please email info@techlorz.com or call +92 333 4647950.';
+            ? 'The form is being activated. Please email info@techlorz.com for now.'
+            : 'Sorry, the message could not be sent. Please email info@techlorz.com.';
         }
       }).catch(function(){
         status.className = 'form-status err';
-        status.textContent = 'Sorry, the message could not be sent. Please email info@techlorz.com or call +92 333 4647950.';
+        status.textContent = 'Sorry, the message could not be sent. Please email info@techlorz.com.';
       }).finally(function(){ btn.disabled = false; btn.textContent = label; });
     });
   }
