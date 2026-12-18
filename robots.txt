@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://techlorz.com
+Sitemap: https://techlorz.com/sitemap.xml
