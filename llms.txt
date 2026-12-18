@@ -1,0 +1,54 @@
+# Techlorz
+
+> Techlorz is the software studio of TECHLORZ (SMC-PRIVATE) LIMITED, a registered software company. Techlorz designs and builds mobile apps, mobile games, web apps, SaaS products, UI/UX design, branding, and AI and automation tools for Android, iOS, and the web, and looks after them after launch.
+
+Techlorz works with an international audience. Contact: info@techlorz.com. Website: https://techlorz.com/
+
+## Pages
+
+- [Home](https://techlorz.com/): Overview of the studio, the services it offers, showcase work, the process from idea to release, and company details.
+- [Services](https://techlorz.com/services/): Each service in detail, including what is included and what the client receives.
+- [Our Story](https://techlorz.com/story/): The studio's mission, what it does, its approach, and how it works after launch.
+- [Privacy Policy](https://techlorz.com/privacy/): How personal information is handled on the website and in mobile apps published by the company.
+- [Account and data deletion](https://techlorz.com/privacy/#account-deletion): How to request deletion of an account and its data for apps published by TECHLORZ (SMC-PRIVATE) LIMITED.
+- [Terms of Service](https://techlorz.com/terms/): Terms for using the techlorz.com website.
+
+## Services
+
+- Mobile Apps for Android & iOS: https://techlorz.com/services/#mobile-apps
+- Mobile Games: https://techlorz.com/services/#mobile-games
+- Web Apps & Websites: https://techlorz.com/services/#web-apps
+- SaaS Products: https://techlorz.com/services/#saas
+- UI/UX Design: https://techlorz.com/services/#ui-ux
+- Branding: https://techlorz.com/services/#branding
+- AI & Automation: https://techlorz.com/services/#ai-automation
+- App Store Publishing & Launch: https://techlorz.com/services/#publishing
+- Maintenance & Support: https://techlorz.com/services/#maintenance
+
+## AI & Automation services
+
+- Business process automation: https://techlorz.com/services/#business-process-automation
+- Workflow automation: https://techlorz.com/services/#workflow-automation
+- Marketing automation: https://techlorz.com/services/#marketing-automation
+- Email automation: https://techlorz.com/services/#email-automation
+- Social media automation: https://techlorz.com/services/#social-media-automation
+- AI chatbots: https://techlorz.com/services/#ai-chatbots
+- Voice AI agents: https://techlorz.com/services/#voice-ai-agents
+- Lead & CRM automation: https://techlorz.com/services/#lead-crm-automation
+- Scheduling automation: https://techlorz.com/services/#scheduling-automation
+- E-commerce automation: https://techlorz.com/services/#ecommerce-automation
+- Document data extraction: https://techlorz.com/services/#document-data-extraction
+- Invoice automation: https://techlorz.com/services/#invoice-automation
+- HR automation: https://techlorz.com/services/#hr-automation
+- RPA (repetitive task bots): https://techlorz.com/services/#rpa
+- AI content generation: https://techlorz.com/services/#ai-content-generation
+- Analytics dashboards: https://techlorz.com/services/#analytics-dashboards
+- Custom AI integration: https://techlorz.com/services/#custom-ai-integration
+
+## Company
+
+- Legal name: TECHLORZ (SMC-PRIVATE) LIMITED
+- Brand: Techlorz
+- Email: info@techlorz.com
+- Mobile applications published by the company on Google Play are offered under the legal name.
+- The projects shown under "Selected work" on the homepage are showcase products and design studies, not client work.

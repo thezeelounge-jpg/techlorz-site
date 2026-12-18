@@ -1,8 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://techlorz.com/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>1</priority></url>
-<url><loc>https://techlorz.com/services/</loc><lastmod>2026-12-18</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-<url><loc>https://techlorz.com/story/</loc><lastmod>2026-12-18</lastmod><changefreq>yearly</changefreq><priority>0.7</priority></url>
-<url><loc>https://techlorz.com/privacy/</loc><lastmod>2026-12-18</lastmod><changefreq>yearly</changefreq><priority>0.8</priority></url>
-<url><loc>https://techlorz.com/terms/</loc><lastmod>2026-12-18</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url>
+    <loc>https://techlorz.com/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://techlorz.com/services/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://techlorz.com/story/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://techlorz.com/privacy/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://techlorz.com/terms/</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
 </urlset>
