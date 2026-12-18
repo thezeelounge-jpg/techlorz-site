@@ -74,3 +74,28 @@
     });
   }
 })();
+
+/* v3.2 Services mega menu */
+(function(){
+  var item = document.querySelector('.has-mega');
+  if (!item) return;
+  var toggle = item.querySelector('.mega-toggle');
+  var link = item.querySelector('.services-link');
+  var desktop = function(){ return window.innerWidth > 860; };
+  var hoverOK = { get matches(){ return window.innerWidth > 860; } };
+  var hoverTimer = null; var hoverOpenedAt = 0;
+  function setOpen(open){
+    item.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  }
+  toggle.addEventListener('click', function(e){ e.stopPropagation(); var wasOpen = item.classList.contains('open'); var hoverOpened = hoverOpenedAt && Date.now() - hoverOpenedAt < 600; setOpen(!(wasOpen && !hoverOpened)); hoverOpenedAt = 0; });
+  item.addEventListener('mouseenter', function(){ if (hoverOK.matches) { clearTimeout(hoverTimer); if (!item.classList.contains('open')) hoverOpenedAt = Date.now(); setOpen(true); } });
+  item.addEventListener('mouseleave', function(){ if (hoverOK.matches) { hoverTimer = setTimeout(function(){ if (!item.contains(document.activeElement)) setOpen(false); }, 180); } });
+  document.addEventListener('click', function(e){ if (!item.contains(e.target)) setOpen(false); });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && item.classList.contains('open')) { setOpen(false); (toggle.offsetParent ? toggle : link).focus(); }
+  });
+  item.addEventListener('focusin', function(e){ if (desktop() && !item.contains(e.relatedTarget) && e.target.matches && e.target.matches(':focus-visible')) setOpen(true); });
+  item.addEventListener('focusout', function(e){ if (!item.contains(e.relatedTarget)) setOpen(false); /* focusout */ });
+  item.querySelectorAll('.mega a').forEach(function(a){ a.addEventListener('click', function(){ setOpen(false); var nl = document.querySelector('.nav-links'); var mb = document.querySelector('.menu-btn'); if (nl) nl.classList.remove('open'); if (mb) mb.setAttribute('aria-expanded','false'); }); });
+})();
