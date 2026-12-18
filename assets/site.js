@@ -1,7 +1,7 @@
 (function(){
   // CONFIG: contact form backend. Submissions are delivered by FormSubmit to FORM_TARGET.
-  // To switch delivery to info@techlorz.com later, change FORM_TARGET (after activating that address with FormSubmit).
-  var FORM_TARGET = 'https://formsubmit.co/ajax/thezeelounge@gmail.com';
+  // Delivers to info@techlorz.com (Zoho Mail).
+  var FORM_TARGET = 'https://formsubmit.co/ajax/info@techlorz.com';
   var FORM_ERROR_HTML = 'Something went wrong. Please email info@techlorz.com or message us on <a href="https://wa.me/923364521726" target="_blank" rel="noopener">WhatsApp</a>.';
 
   var menuBtn = document.querySelector('.menu-btn');
